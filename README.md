@@ -27,7 +27,7 @@ Cliff-Plateau-Climb/
 | Component | Description |
 |-----------|-------------|
 | [cliff_plateau_climb](./cliff_plateau_climb_pattern/) | Layer-wise token similarity analysis revealing the three-phase pattern |
-| [information_scrambling_index](./information_scrambling_index/) | Quantifies cross-patch information mixing via reconstruction probes |
+| [information_scrambling_index](./information_scrambing_index/) | Quantifies cross-patch information mixing via reconstruction probes |
 | [hub_marginalization](./hub_marginalization/) | Graph-theoretic analysis of attention dynamics (ACI/CCC) and Neural Collapse metrics |
 
 ## Citation
