@@ -1,5 +1,3 @@
-# Cliff-Plateau-Climb
-
 # Mechanisms of Non-Monotonic Scaling in Vision Transformers
 
 [[arXiv]](https://arxiv.org/abs/2511.21635)
