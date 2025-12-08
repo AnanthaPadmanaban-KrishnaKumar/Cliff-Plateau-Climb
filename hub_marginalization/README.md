@@ -11,7 +11,7 @@ Quantifies attention dynamics and [CLS] token marginalization across layers usin
 ## Usage
 
 ```bash
-python tier1_consensus_nc_vit.py \
+python consensus_nc_vit.py \
     --data /path/to/imagenet/val \
     --models vit_small_patch16_224 vit_base_patch16_224 vit_large_patch16_224 \
     --batch-size 256 \
